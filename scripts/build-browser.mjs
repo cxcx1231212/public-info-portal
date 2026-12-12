@@ -1,4 +1,5 @@
 import { build } from "esbuild";
+import './fix-three-period.mjs';
 
 await build({
   entryPoints: ["src/browser-loader.ts"],
